@@ -1,0 +1,336 @@
+"tab_home" = "Главная";
+"tab_search" = "Поиск";
+"tab_add" = "Мой ресторан";
+"tab_profile" = "Профиль";
+
+"nav_home" = "TabeMiru";
+"nav_search" = "Поиск";
+"nav_add" = "Мой ресторан";
+"nav_profile" = "Профиль";
+
+
+// MARK: - Categories
+
+"category.all" = "Все";
+
+"category.uzbek" = "Узбекская";
+"category.japanese" = "Японская";
+"category.korean" = "Корейская";
+"category.chinese" = "Китайская";
+"category.indian" = "Индийская";
+"category.italian" = "Итальянская";
+"category.french" = "Французская";
+"category.american" = "Американская";
+"category.mexican" = "Мексиканская";
+"category.turkish" = "Турецкая";
+"category.thai" = "Тайская";
+"category.vietnamese" = "Вьетнамская";
+"category.spanish" = "Испанская";
+"category.greek" = "Греческая";
+"category.arabic" = "Арабская";
+"category.mediterranean" = "Средиземноморская";
+
+"category.cafe" = "Кафе";
+"category.fast_food" = "Фастфуд";
+"category.bakery" = "Пекарня";
+"category.pizzeria" = "Пиццерия";
+"category.steakhouse" = "Стейкхаус";
+"category.seafood" = "Морепродукты";
+"category.barbecue" = "Барбекю";
+"category.dessert" = "Десерты";
+"category.vegetarian" = "Вегетарианская";
+"category.vegan" = "Веганская";
+
+"category.other" = "Другое";
+
+
+// MARK: - Home
+
+"home_good_morning" = "Доброе утро,";
+"home_good_afternoon" = "Добрый день,";
+"home_good_evening" = "Добрый вечер,";
+
+"home_categories" = "Категории";
+
+"home_all_restaurants" = "Все рестораны (%d)";
+"home_category_restaurants" = "%@ рестораны (%d)";
+
+"home_featured_restaurants" = "Рекомендуемые рестораны";
+"home_popular_near_you" = "Популярные рестораны рядом";
+
+
+// MARK: - All Restaurants
+
+"all_restaurants_title" = "Все рестораны";
+
+
+// MARK: - Common
+
+"common_all" = "Все";
+"common_other" = "Другое";
+
+"common_cancel" = "Отмена";
+"common_ok" = "ОК";
+
+"common_error" = "Ошибка";
+"common_success" = "Успешно";
+
+"common_save" = "Сохранить";
+"common_select" = "Выбрать";
+
+"common_delete" = "Удалить";
+"common_edit" = "Редактировать";
+
+"common_back" = "Назад";
+"common_close" = "Закрыть";
+
+"common_yes" = "Да";
+"common_no" = "Нет";
+
+"common_see_all" = "Посмотреть все";
+
+"common_open" = "Открыто";
+"common_closed" = "Закрыто";
+
+"common_not_provided" = "Не указано";
+"common_no_description" = "Описание отсутствует";
+
+"common_phone" = "Телефон";
+"common_website" = "Веб-сайт";
+"common_address" = "Адрес";
+"common_location" = "Местоположение";
+"common_description" = "Описание";
+
+"common_reviews" = "Отзывы";
+
+"common_loading" = "Загрузка...";
+"common_something_went_wrong" = "Что-то пошло не так";
+
+"common_share" = "Поделиться";
+
+"common_no_reviews" = "Нет отзывов";
+"common_km_away" = "%@ км отсюда";
+"common_opening_hours" = "%@–%@";
+
+
+// MARK: - Restaurant
+
+"restaurant_reviews" = "Отзывы";
+"restaurant_write_review" = "Написать отзыв";
+"restaurant_add_to_favorites" = "Добавить в избранное";
+
+
+// MARK: - Profile
+
+"my_activity" = "Моя активность";
+"my_reviews" = "Мои отзывы";
+"my_restaurants" = "Мои рестораны";
+"saved" = "Сохранённые";
+
+"settings" = "Настройки";
+"language" = "Язык";
+"notifications" = "Уведомления";
+
+"other" = "Другое";
+"about" = "О приложении";
+"log_out" = "Выйти";
+
+
+// MARK: - Languages
+
+"english" = "Английский";
+"uzbek" = "Узбекский";
+"russian" = "Русский";
+"japanese" = "Японский";
+
+
+// MARK: - Restaurant Detail
+
+"detail_write_review" = "Написать отзыв";
+"detail_reviews" = "Отзывы";
+"detail_phone" = "Телефон";
+"detail_website" = "Веб-сайт";
+"detail_location" = "Местоположение";
+"detail_get_directions" = "Построить маршрут";
+"detail_opening_hours_unavailable" = "Часы работы недоступны";
+"detail_mon_sun_hours" = "Пн-Вс: %@ - %@";
+"detail_see_all_reviews" = "Посмотреть все отзывы";
+
+"detail_share_experience" = "Поделитесь своим опытом";
+"detail_first_review" = "Станьте первым, кто оставит отзыв об этом ресторане\nи поможет сообществу!";
+
+"detail_reviews_count" = "(%d отзывов)";
+"detail_reviews_count_k" = "(%@ тыс. отзывов)";
+
+
+// MARK: - Write Review
+
+"review_write_title" = "Написать отзыв";
+"review_tap_to_rate" = "Нажмите, чтобы оценить";
+"review_your_experience" = "Ваш опыт";
+"review_placeholder" = "Какие блюда вам понравились? Как было обслуживание?";
+"review_post" = "Опубликовать отзыв";
+
+"review_rating_required" = "Требуется оценка";
+"review_rating_required_message" = "Пожалуйста, выберите оценку перед публикацией отзыва.";
+
+"review_posted" = "Отзыв опубликован!";
+"review_posted_message" = "Спасибо, что поделились своим опытом.";
+
+"review_unable_to_post" = "Не удалось опубликовать";
+"review_login_required" = "Требуется вход";
+"review_login_required_message" = "Войдите в аккаунт, чтобы написать отзыв.";
+
+"review_something_went_wrong" = "Что-то пошло не так";
+"review_check_connection" = "Проверьте подключение к интернету и попробуйте снова.";
+
+
+// MARK: - Edit Review
+
+"review_edit_title" = "Редактировать отзыв";
+"review_save_changes" = "Сохранить изменения";
+"review_delete" = "Удалить отзыв";
+
+"review_delete_confirmation" = "Вы уверены, что хотите удалить свой отзыв?";
+"review_deleted" = "Отзыв удалён";
+"review_deleted_message" = "Ваш отзыв был удалён.";
+
+"review_updated" = "Отзыв обновлён";
+"review_updated_message" = "Ваш отзыв был обновлён.";
+
+
+// MARK: - All Reviews
+
+"all_reviews_title" = "Все отзывы";
+"all_reviews_empty" = "Отзывов пока нет.";
+"all_reviews_empty_message" = "Станьте первым, кто поделится своим опытом!";
+"restaurant_reviews_count" = "(%@ отзывов)";
+"restaurant_opening_hours_format" = "Пн-Вс: %@ - %@";
+"restaurant_first_review_message" = "Станьте первым, кто оставит отзыв об этом ресторане\nи поможет сообществу!";
+"restaurant_see_all_reviews" = "Посмотреть все отзывы";
+
+
+// MARK: - Restaurant Detail / Opening Hours
+
+"detail_opening_hours" = "Часы работы";
+"detail_opening_hours_unavailable" = "Часы работы недоступны";
+"detail_mon_sun_hours" = "%@ - %@";
+"common_all" = "Все";
+"common_open" = "Открыто";
+"common_closed" = "Закрыто";
+"common_km_away" = "%@ км отсюда";
+
+"home_all_restaurants" = "Все рестораны (%d)";
+"home_category_restaurants" = "%@ рестораны (%d)";
+
+// MARK: - Search
+
+"search_title" = "Поиск";
+"search_placeholder" = "Поиск ресторанов";
+"search_no_results" = "Рестораны не найдены";
+"search_no_results_message" = "Попробуйте выполнить поиск по другому названию или категории.";
+"search_clear" = "Очистить";
+"search_categories" = "Категории";
+
+// MARK: - Restaurant Status
+
+"restaurant_open" = "Открыто";
+"restaurant_closed" = "Закрыто";
+"my_restaurant" = "Мой ресторан";
+"my_restaurant_add_title" = "Добавьте свой ресторан";
+"my_restaurant_add_description" = "Поделитесь своим рестораном с сообществом TabeMiru и узнайте, как посетители оценивают ваше заведение.";
+"my_restaurant_add_button" = "Добавить ресторан";
+"my_restaurant_statistics" = "Статистика ресторана";
+"my_restaurant_average_rating" = "Средняя оценка";
+"my_restaurant_reviews" = "Отзывы";
+"my_restaurant_details" = "Информация о ресторане";
+"my_restaurant_address" = "Адрес";
+"my_restaurant_phone" = "Телефон";
+"my_restaurant_website" = "Веб-сайт";
+"my_restaurant_opening_hours" = "Часы работы";
+"my_restaurant_description" = "Описание";
+"my_restaurant_edit" = "Редактировать ресторан";
+
+// MARK: - Add Restaurant
+
+"add_restaurant_title" = "Добавить ресторан";
+"add_restaurant_edit_title" = "Редактировать ресторан";
+
+"add_restaurant_cover_image" = "Обложка";
+"add_restaurant_upload_photo_hint" = "Нажмите, чтобы загрузить качественное фото";
+
+"add_restaurant_name" = "Название ресторана";
+"add_restaurant_name_placeholder" = "Введите название ресторана";
+
+"add_restaurant_category" = "Категория";
+"add_restaurant_category_placeholder" = "например: Японская, Кафе, Итальянская";
+
+"add_restaurant_address" = "Адрес";
+"add_restaurant_address_placeholder" = "Адрес ресторана";
+
+"add_restaurant_location" = "Местоположение";
+"add_restaurant_location_not_selected" = "Местоположение не выбрано";
+"add_restaurant_select" = "Выбрать";
+
+"add_restaurant_phone" = "Телефон";
+"add_restaurant_phone_placeholder" = "Номер телефона";
+
+"add_restaurant_website" = "Веб-сайт";
+"add_restaurant_website_placeholder" = "https://example.com";
+
+"add_restaurant_opening_time" = "Время открытия";
+"add_restaurant_opening_time_placeholder" = "например: 09:00";
+
+"add_restaurant_closing_time" = "Время закрытия";
+"add_restaurant_closing_time_placeholder" = "например: 22:00";
+
+"add_restaurant_description" = "Описание";
+
+"add_restaurant_save" = "Добавить ресторан";
+"add_restaurant_save_changes" = "Сохранить изменения";
+
+"add_restaurant_missing_name" = "Не указано название";
+"add_restaurant_missing_name_message" = "Введите название ресторана.";
+
+"add_restaurant_missing_category" = "Не указана категория";
+"add_restaurant_missing_category_message" = "Введите категорию ресторана.";
+
+"add_restaurant_missing_address" = "Не указан адрес";
+"add_restaurant_missing_address_message" = "Введите адрес ресторана.";
+
+"add_restaurant_missing_location" = "Не указано местоположение";
+"add_restaurant_missing_location_message" = "Выберите местоположение ресторана на карте.";
+
+"add_restaurant_please_login_again" = "Войдите в аккаунт снова.";
+"add_restaurant_not_found" = "Ресторан не найден.";
+"add_restaurant_something_went_wrong" = "Что-то пошло не так.";
+"location" = "Местоположение";
+"location_not_selected" = "Местоположение не выбрано";
+"location_select" = "Выбрать";
+"location_select_location" = "Выберите местоположение";
+"location_selected" = "Выбранное местоположение";
+"location_tap_map" = "Нажмите на карту, чтобы выбрать местоположение.";
+"location_confirm" = "Подтвердить местоположение";
+"location_finding_address" = "Поиск адреса...";
+"location_access" = "Доступ к местоположению";
+"location_access_message" = "Разрешите доступ к местоположению в настройках, чтобы использовать ваше текущее местоположение.";
+"location_cancel" = "Отмена";
+"location_open_settings" = "Открыть настройки";
+
+// MARK: - Edit Profile
+
+"profile_edit" = "Редактировать профиль";
+"profile_change_photo" = "Изменить фото";
+"profile_first_name" = "Имя";
+"profile_last_name" = "Фамилия";
+"profile_save" = "Сохранить";
+
+"profile_first_name_required" = "Введите имя.";
+"profile_update_success" = "Профиль успешно обновлён.";
+"profile_update_failed" = "Не удалось обновить профиль.";
+"profile_failed_prepare_avatar" = "Не удалось подготовить фотографию.";
+
+"my_restaurant_delete_title" = "Удалить ресторан";
+"my_restaurant_delete_message" = "Вы уверены, что хотите удалить свой ресторан?";
+"my_restaurant_delete_success" = "Ваш ресторан был удалён.";
+"my_restaurant_delete_error" = "Не удалось удалить ресторан.";

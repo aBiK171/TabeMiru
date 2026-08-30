@@ -1,0 +1,337 @@
+"tab_home" = "Home";
+"tab_search" = "Search";
+"tab_add" = "My Restaurant";
+"tab_profile" = "Profile";
+
+"nav_home" = "TabeMiru";
+"nav_search" = "Search";
+"nav_add" = "My Restaurant";
+"nav_profile" = "Profile";
+
+
+// MARK: - Categories
+
+"category.all" = "All";
+
+"category.uzbek" = "Uzbek";
+"category.japanese" = "Japanese";
+"category.korean" = "Korean";
+"category.chinese" = "Chinese";
+"category.indian" = "Indian";
+"category.italian" = "Italian";
+"category.french" = "French";
+"category.american" = "American";
+"category.mexican" = "Mexican";
+"category.turkish" = "Turkish";
+"category.thai" = "Thai";
+"category.vietnamese" = "Vietnamese";
+"category.spanish" = "Spanish";
+"category.greek" = "Greek";
+"category.arabic" = "Arabic";
+"category.mediterranean" = "Mediterranean";
+
+"category.cafe" = "Cafe";
+"category.fast_food" = "Fast Food";
+"category.bakery" = "Bakery";
+"category.pizzeria" = "Pizzeria";
+"category.steakhouse" = "Steakhouse";
+"category.seafood" = "Seafood";
+"category.barbecue" = "Barbecue";
+"category.dessert" = "Dessert";
+"category.vegetarian" = "Vegetarian";
+"category.vegan" = "Vegan";
+
+"category.other" = "Other";
+
+
+// MARK: - Home
+
+"home_good_morning" = "Good morning,";
+"home_good_afternoon" = "Good afternoon,";
+"home_good_evening" = "Good evening,";
+
+"home_categories" = "Categories";
+
+"home_all_restaurants" = "All restaurants (%d)";
+"home_category_restaurants" = "%@ restaurants (%d)";
+
+"home_featured_restaurants" = "Featured Restaurants";
+"home_popular_near_you" = "Popular Near You";
+
+
+// MARK: - All Restaurants
+
+"all_restaurants_title" = "All Restaurants";
+
+
+// MARK: - Common
+
+"common_all" = "All";
+"common_other" = "Other";
+
+"common_cancel" = "Cancel";
+"common_ok" = "OK";
+
+"common_error" = "Error";
+"common_success" = "Success";
+
+"common_save" = "Save";
+"common_select" = "Select";
+
+"common_delete" = "Delete";
+"common_edit" = "Edit";
+
+"common_back" = "Back";
+"common_close" = "Close";
+
+"common_yes" = "Yes";
+"common_no" = "No";
+
+"common_see_all" = "See all";
+
+"common_open" = "Open";
+"common_closed" = "Closed";
+
+"common_not_provided" = "Not provided";
+"common_no_description" = "No description";
+
+"common_phone" = "Phone";
+"common_website" = "Website";
+"common_address" = "Address";
+"common_location" = "Location";
+"common_description" = "Description";
+
+"common_reviews" = "Reviews";
+
+"common_loading" = "Loading...";
+"common_something_went_wrong" = "Something went wrong";
+
+"common_share" = "Share";
+
+"common_no_reviews" = "No reviews";
+"common_km_away" = "%@ km away";
+"common_opening_hours" = "%@–%@";
+
+
+// MARK: - Restaurant
+
+"restaurant_reviews" = "Reviews";
+"restaurant_write_review" = "Write a Review";
+"restaurant_add_to_favorites" = "Add to Favorites";
+
+
+// MARK: - Profile
+
+"my_activity" = "My Activity";
+"my_reviews" = "My Reviews";
+"my_restaurants" = "My Restaurants";
+"saved" = "Saved";
+
+"settings" = "Settings";
+"language" = "Language";
+"notifications" = "Notifications";
+
+"other" = "Other";
+"about" = "About";
+"log_out" = "Log Out";
+
+
+// MARK: - Languages
+
+"english" = "English";
+"uzbek" = "Uzbek";
+"russian" = "Russian";
+"japanese" = "Japanese";
+
+
+// MARK: - Restaurant Detail
+
+"detail_write_review" = "Write a Review";
+"detail_reviews" = "Reviews";
+"detail_phone" = "Phone";
+"detail_website" = "Website";
+"detail_location" = "Location";
+"detail_get_directions" = "Get Directions";
+"detail_opening_hours_unavailable" = "Opening hours unavailable";
+"detail_mon_sun_hours" = "Mon-Sun: %@ - %@";
+"detail_see_all_reviews" = "See All Reviews";
+
+"detail_share_experience" = "Share your experience";
+"detail_first_review" = "Be the first to review this restaurant\nand help the community!";
+
+"detail_reviews_count" = "(%d reviews)";
+"detail_reviews_count_k" = "(%@k reviews)";
+
+
+// MARK: - Write Review
+
+"review_write_title" = "Write a Review";
+"review_tap_to_rate" = "Tap to Rate";
+"review_your_experience" = "Your Experience";
+"review_placeholder" = "What dishes did you love? How was the service?";
+"review_post" = "Post Review";
+
+"review_rating_required" = "Rating Required";
+"review_rating_required_message" = "Please select a rating before posting your review.";
+
+"review_posted" = "Review Posted!";
+"review_posted_message" = "Thank you for sharing your experience.";
+
+"review_unable_to_post" = "Unable to Post";
+"review_login_required" = "Login Required";
+"review_login_required_message" = "Please login to write a review.";
+
+"review_something_went_wrong" = "Something Went Wrong";
+"review_check_connection" = "Please check your connection and try again.";
+
+
+// MARK: - Edit Review
+
+"review_edit_title" = "Edit Review";
+"review_save_changes" = "Save Changes";
+"review_delete" = "Delete Review";
+
+"review_delete_confirmation" = "Are you sure you want to delete your review?";
+"review_deleted" = "Review Deleted";
+"review_deleted_message" = "Your review has been deleted.";
+
+"review_updated" = "Review Updated";
+"review_updated_message" = "Your review has been updated.";
+
+
+// MARK: - All Reviews
+
+"all_reviews_title" = "All Reviews";
+"all_reviews_empty" = "No reviews yet.";
+"all_reviews_empty_message" = "Be the first to share your experience!";
+"restaurant_reviews_count" = "(%@ reviews)";
+"restaurant_opening_hours_format" = "Mon-Sun: %@ - %@";
+"restaurant_first_review_message" = "Be the first to review this restaurant\nand help the community!";
+"restaurant_see_all_reviews" = "See All Reviews";
+
+
+// MARK: - Restaurant Detail / Opening Hours
+
+"detail_opening_hours" = "Opening Hours";
+"detail_opening_hours_unavailable" = "Opening hours unavailable";
+"detail_mon_sun_hours" = "%@ - %@";
+"common_all" = "All";
+"common_open" = "Open";
+"common_closed" = "Closed";
+"common_km_away" = "%@ km away";
+
+"home_all_restaurants" = "All restaurants (%d)";
+"home_category_restaurants" = "%@ restaurants (%d)";
+// MARK: - Search
+
+"search_title" = "Search";
+"search_placeholder" = "Search restaurants";
+"search_no_results" = "No restaurants found";
+"search_no_results_message" = "Try searching with a different name or category.";
+"search_clear" = "Clear";
+"search_categories" = "Categories";
+
+// MARK: - Restaurant Status
+
+"restaurant_open" = "Open";
+"restaurant_closed" = "Closed";
+"my_restaurant" = "My Restaurant";
+"my_restaurant_add_title" = "Add Your Restaurant";
+"my_restaurant_add_description" = "Share your restaurant with the TabeMiru community and see how customers experience your place.";
+"my_restaurant_add_button" = "Add Restaurant";
+"my_restaurant_statistics" = "Restaurant Statistics";
+"my_restaurant_average_rating" = "Average Rating";
+"my_restaurant_reviews" = "Reviews";
+"my_restaurant_details" = "Restaurant Details";
+"my_restaurant_address" = "Address";
+"my_restaurant_phone" = "Phone";
+"my_restaurant_website" = "Website";
+"my_restaurant_opening_hours" = "Opening Hours";
+"my_restaurant_description" = "Description";
+"my_restaurant_edit" = "Edit Restaurant";
+
+
+// MARK: - Add Restaurant
+
+"add_restaurant_title" = "Add Restaurant";
+"add_restaurant_edit_title" = "Edit Restaurant";
+
+"add_restaurant_cover_image" = "Cover Image";
+"add_restaurant_upload_photo_hint" = "Tap to upload a high-quality photo";
+
+"add_restaurant_name" = "Restaurant Name";
+"add_restaurant_name_placeholder" = "Enter restaurant name";
+
+"add_restaurant_category" = "Category";
+"add_restaurant_category_placeholder" = "e.g. Japanese, Cafe, Italian";
+
+"add_restaurant_address" = "Address";
+"add_restaurant_address_placeholder" = "Restaurant address";
+
+"add_restaurant_location" = "Location";
+"add_restaurant_location_not_selected" = "Location not selected";
+"add_restaurant_select" = "Select";
+
+"add_restaurant_phone" = "Phone";
+"add_restaurant_phone_placeholder" = "Phone number";
+
+"add_restaurant_website" = "Website";
+"add_restaurant_website_placeholder" = "https://example.com";
+
+"add_restaurant_opening_time" = "Opening Time";
+"add_restaurant_opening_time_placeholder" = "e.g. 09:00";
+
+"add_restaurant_closing_time" = "Closing Time";
+"add_restaurant_closing_time_placeholder" = "e.g. 22:00";
+
+"add_restaurant_description" = "Description";
+
+"add_restaurant_save" = "Add Restaurant";
+"add_restaurant_save_changes" = "Save Changes";
+
+"add_restaurant_missing_name" = "Missing Name";
+"add_restaurant_missing_name_message" = "Please enter your restaurant name.";
+
+"add_restaurant_missing_category" = "Missing Category";
+"add_restaurant_missing_category_message" = "Please enter a restaurant category.";
+
+"add_restaurant_missing_address" = "Missing Address";
+"add_restaurant_missing_address_message" = "Please enter a restaurant address.";
+
+"add_restaurant_missing_location" = "Missing Location";
+"add_restaurant_missing_location_message" = "Please select the restaurant location on the map.";
+
+"add_restaurant_please_login_again" = "Please log in again.";
+"add_restaurant_not_found" = "Restaurant not found.";
+"add_restaurant_something_went_wrong" = "Something went wrong.";
+"location" = "Location";
+"location_not_selected" = "Location not selected";
+"location_select" = "Select";
+"location_select_location" = "Select Location";
+"location_selected" = "Selected Location";
+"location_tap_map" = "Tap on the map to select a location.";
+"location_confirm" = "Confirm Location";
+"location_finding_address" = "Finding address...";
+"location_access" = "Location Access";
+"location_access_message" = "Please allow location access in Settings to use your current location.";
+"location_cancel" = "Cancel";
+"location_open_settings" = "Open Settings";
+
+// MARK: - Edit Profile
+
+"profile_edit" = "Edit Profile";
+"profile_change_photo" = "Change Photo";
+"profile_first_name" = "First Name";
+"profile_last_name" = "Last Name";
+"profile_save" = "Save";
+
+"profile_first_name_required" = "First name is required.";
+"profile_update_success" = "Profile updated successfully.";
+"profile_update_failed" = "Failed to update profile.";
+"profile_failed_prepare_avatar" = "Failed to prepare avatar.";
+
+
+"my_restaurant_delete_title" = "Delete Restaurant";
+"my_restaurant_delete_message" = "Are you sure you want to delete your restaurant?";
+"my_restaurant_delete_success" = "Your restaurant has been deleted.";
+"my_restaurant_delete_error" = "Failed to delete your restaurant.";

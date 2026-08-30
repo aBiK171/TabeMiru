@@ -1,0 +1,335 @@
+"tab_home" = "Bosh sahifa";
+"tab_search" = "Qidiruv";
+"tab_add" = "Restoranim";
+"tab_profile" = "Profil";
+
+"nav_home" = "TabeMiru";
+"nav_search" = "Qidiruv";
+"nav_add" = "Restoranim";
+"nav_profile" = "Profil";
+
+
+// MARK: - Categories
+
+"category.all" = "Barchasi";
+
+"category.uzbek" = "O‘zbek";
+"category.japanese" = "Yapon";
+"category.korean" = "Koreys";
+"category.chinese" = "Xitoy";
+"category.indian" = "Hind";
+"category.italian" = "Italyan";
+"category.french" = "Fransuz";
+"category.american" = "Amerika";
+"category.mexican" = "Meksika";
+"category.turkish" = "Turk";
+"category.thai" = "Tailand";
+"category.vietnamese" = "Vyetnam";
+"category.spanish" = "Ispan";
+"category.greek" = "Yunon";
+"category.arabic" = "Arab";
+"category.mediterranean" = "O‘rta yer dengizi";
+
+"category.cafe" = "Kafe";
+"category.fast_food" = "Fast food";
+"category.bakery" = "Nonvoyxona";
+"category.pizzeria" = "Pitsseriya";
+"category.steakhouse" = "Steykxona";
+"category.seafood" = "Dengiz mahsulotlari";
+"category.barbecue" = "Barbekyu";
+"category.dessert" = "Desert";
+"category.vegetarian" = "Vegetarian";
+"category.vegan" = "Vegan";
+
+"category.other" = "Boshqa";
+
+
+// MARK: - Home
+
+"home_good_morning" = "Xayrli tong,";
+"home_good_afternoon" = "Xayrli kun,";
+"home_good_evening" = "Xayrli kech,";
+
+"home_categories" = "Kategoriyalar";
+
+"home_all_restaurants" = "Barcha restoranlar (%d)";
+"home_category_restaurants" = "%@ restoranlari (%d)";
+
+"home_featured_restaurants" = "Tavsiya etilgan restoranlar";
+"home_popular_near_you" = "Yaqin atrofdagi mashhur restoranlar";
+
+
+// MARK: - All Restaurants
+
+"all_restaurants_title" = "Barcha restoranlar";
+
+
+// MARK: - Common
+
+"common_all" = "Barchasi";
+"common_other" = "Boshqa";
+
+"common_cancel" = "Bekor qilish";
+"common_ok" = "OK";
+
+"common_error" = "Xatolik";
+"common_success" = "Muvaffaqiyatli";
+
+"common_save" = "Saqlash";
+"common_select" = "Tanlash";
+
+"common_delete" = "O‘chirish";
+"common_edit" = "Tahrirlash";
+
+"common_back" = "Orqaga";
+"common_close" = "Yopish";
+
+"common_yes" = "Ha";
+"common_no" = "Yo‘q";
+
+"common_see_all" = "Barchasini ko‘rish";
+
+"common_open" = "Ochiq";
+"common_closed" = "Yopiq";
+
+"common_not_provided" = "Ko‘rsatilmagan";
+"common_no_description" = "Tavsif mavjud emas";
+
+"common_phone" = "Telefon";
+"common_website" = "Veb-sayt";
+"common_address" = "Manzil";
+"common_location" = "Joylashuv";
+"common_description" = "Tavsif";
+
+"common_reviews" = "Sharhlar";
+
+"common_loading" = "Yuklanmoqda...";
+"common_something_went_wrong" = "Nimadir xato ketdi";
+
+"common_share" = "Ulashish";
+
+"common_no_reviews" = "Sharhlar yo‘q";
+"common_km_away" = "%@ km uzoqlikda";
+"common_opening_hours" = "%@–%@";
+
+
+// MARK: - Restaurant
+
+"restaurant_reviews" = "Sharhlar";
+"restaurant_write_review" = "Sharh yozish";
+"restaurant_add_to_favorites" = "Sevimlilarga qo‘shish";
+
+
+// MARK: - Profile
+
+"my_activity" = "Faoliyatim";
+"my_reviews" = "Sharhlarim";
+"my_restaurants" = "Restoranlarim";
+"saved" = "Saqlanganlar";
+
+"settings" = "Sozlamalar";
+"language" = "Til";
+"notifications" = "Bildirishnomalar";
+
+"other" = "Boshqa";
+"about" = "Ilova haqida";
+"log_out" = "Chiqish";
+
+
+// MARK: - Languages
+
+"english" = "Ingliz tili";
+"uzbek" = "O‘zbek tili";
+"russian" = "Rus tili";
+"japanese" = "Yapon tili";
+
+
+// MARK: - Restaurant Detail
+
+"detail_write_review" = "Sharh yozish";
+"detail_reviews" = "Sharhlar";
+"detail_phone" = "Telefon";
+"detail_website" = "Veb-sayt";
+"detail_location" = "Joylashuv";
+"detail_get_directions" = "Yo‘nalish olish";
+"detail_opening_hours_unavailable" = "Ish vaqti mavjud emas";
+"detail_mon_sun_hours" = "Dush-Yak: %@ - %@";
+"detail_see_all_reviews" = "Barcha sharhlarni ko‘rish";
+
+"detail_share_experience" = "Tajribangiz bilan o‘rtoqlashing";
+"detail_first_review" = "Bu restoran haqida birinchi bo‘lib sharh yozing\nva hamjamiyatga yordam bering!";
+
+"detail_reviews_count" = "(%d ta sharh)";
+"detail_reviews_count_k" = "(%@ mingta sharh)";
+
+
+// MARK: - Write Review
+
+"review_write_title" = "Sharh yozish";
+"review_tap_to_rate" = "Baholash uchun bosing";
+"review_your_experience" = "Sizning tajribangiz";
+"review_placeholder" = "Qaysi taomlar sizga yoqdi? Xizmat qanday edi?";
+"review_post" = "Sharhni yuborish";
+
+"review_rating_required" = "Baho talab qilinadi";
+"review_rating_required_message" = "Sharhni yuborishdan oldin baho tanlang.";
+
+"review_posted" = "Sharh yuborildi!";
+"review_posted_message" = "Tajribangiz bilan o‘rtoqlashganingiz uchun rahmat.";
+
+"review_unable_to_post" = "Sharhni yuborib bo‘lmadi";
+"review_login_required" = "Kirish talab qilinadi";
+"review_login_required_message" = "Sharh yozish uchun tizimga kiring.";
+
+"review_something_went_wrong" = "Nimadir xato ketdi";
+"review_check_connection" = "Internet aloqangizni tekshiring va qaytadan urinib ko‘ring.";
+
+
+// MARK: - Edit Review
+
+"review_edit_title" = "Sharhni tahrirlash";
+"review_save_changes" = "O‘zgarishlarni saqlash";
+"review_delete" = "Sharhni o‘chirish";
+
+"review_delete_confirmation" = "Sharhingizni o‘chirishni xohlaysizmi?";
+"review_deleted" = "Sharh o‘chirildi";
+"review_deleted_message" = "Sharhingiz o‘chirildi.";
+
+"review_updated" = "Sharh yangilandi";
+"review_updated_message" = "Sharhingiz yangilandi.";
+
+
+// MARK: - All Reviews
+
+"all_reviews_title" = "Barcha sharhlar";
+"all_reviews_empty" = "Hali sharhlar yo‘q.";
+"all_reviews_empty_message" = "Birinchi bo‘lib tajribangiz bilan o‘rtoqlashing!";
+"restaurant_reviews_count" = "(%@ ta sharh)";
+"restaurant_opening_hours_format" = "Dush-Yak: %@ - %@";
+"restaurant_first_review_message" = "Bu restoran haqida birinchi bo‘lib sharh yozing\nva hamjamiyatga yordam bering!";
+"restaurant_see_all_reviews" = "Barcha sharhlarni ko‘rish";
+
+
+// MARK: - Restaurant Detail / Opening Hours
+
+"detail_opening_hours" = "Ish vaqti";
+"detail_opening_hours_unavailable" = "Ish vaqti mavjud emas";
+"detail_mon_sun_hours" = "%@ - %@";
+"common_all" = "Barchasi";
+"common_open" = "Ochiq";
+"common_closed" = "Yopiq";
+"common_km_away" = "%@ km uzoqlikda";
+
+"home_all_restaurants" = "Barcha restoranlar (%d)";
+"home_category_restaurants" = "%@ restoranlari (%d)";
+// MARK: - Search
+
+"search_title" = "Qidiruv";
+"search_placeholder" = "Restoranlarni qidirish";
+"search_no_results" = "Restoranlar topilmadi";
+"search_no_results_message" = "Boshqa nom yoki kategoriya bilan qidirib ko‘ring.";
+"search_clear" = "Tozalash";
+"search_categories" = "Kategoriyalar";
+
+// MARK: - Restaurant Status
+
+"restaurant_open" = "Ochiq";
+"restaurant_closed" = "Yopiq";
+"my_restaurant" = "Mening restoranim";
+"my_restaurant_add_title" = "Restoraningizni qo‘shing";
+"my_restaurant_add_description" = "Restoraningizni TabeMiru hamjamiyati bilan baham ko‘ring va mijozlarning tajribasi bilan tanishing.";
+"my_restaurant_add_button" = "Restoran qo‘shish";
+"my_restaurant_statistics" = "Restoran statistikasi";
+"my_restaurant_average_rating" = "O‘rtacha baho";
+"my_restaurant_reviews" = "Sharhlar";
+"my_restaurant_details" = "Restoran ma’lumotlari";
+"my_restaurant_address" = "Manzil";
+"my_restaurant_phone" = "Telefon";
+"my_restaurant_website" = "Veb-sayt";
+"my_restaurant_opening_hours" = "Ish vaqti";
+"my_restaurant_description" = "Tavsif";
+"my_restaurant_edit" = "Restoranni tahrirlash";
+
+// MARK: - Add Restaurant
+
+"add_restaurant_title" = "Restoran qo‘shish";
+"add_restaurant_edit_title" = "Restoranni tahrirlash";
+
+"add_restaurant_cover_image" = "Muqova rasmi";
+"add_restaurant_upload_photo_hint" = "Yuqori sifatli surat yuklash uchun bosing";
+
+"add_restaurant_name" = "Restoran nomi";
+"add_restaurant_name_placeholder" = "Restoran nomini kiriting";
+
+"add_restaurant_category" = "Kategoriya";
+"add_restaurant_category_placeholder" = "masalan: Yapon, Kafe, Italyan";
+
+"add_restaurant_address" = "Manzil";
+"add_restaurant_address_placeholder" = "Restoran manzili";
+
+"add_restaurant_location" = "Joylashuv";
+"add_restaurant_location_not_selected" = "Joylashuv tanlanmagan";
+"add_restaurant_select" = "Tanlash";
+
+"add_restaurant_phone" = "Telefon";
+"add_restaurant_phone_placeholder" = "Telefon raqami";
+
+"add_restaurant_website" = "Veb-sayt";
+"add_restaurant_website_placeholder" = "https://example.com";
+
+"add_restaurant_opening_time" = "Ochilish vaqti";
+"add_restaurant_opening_time_placeholder" = "masalan: 09:00";
+
+"add_restaurant_closing_time" = "Yopilish vaqti";
+"add_restaurant_closing_time_placeholder" = "masalan: 22:00";
+
+"add_restaurant_description" = "Tavsif";
+
+"add_restaurant_save" = "Restoran qo‘shish";
+"add_restaurant_save_changes" = "O‘zgarishlarni saqlash";
+
+"add_restaurant_missing_name" = "Nom kiritilmagan";
+"add_restaurant_missing_name_message" = "Restoran nomini kiriting.";
+
+"add_restaurant_missing_category" = "Kategoriya kiritilmagan";
+"add_restaurant_missing_category_message" = "Restoran kategoriyasini kiriting.";
+
+"add_restaurant_missing_address" = "Manzil kiritilmagan";
+"add_restaurant_missing_address_message" = "Restoran manzilini kiriting.";
+
+"add_restaurant_missing_location" = "Joylashuv tanlanmagan";
+"add_restaurant_missing_location_message" = "Restoran joylashuvini xaritada tanlang.";
+
+"add_restaurant_please_login_again" = "Iltimos, qayta tizimga kiring.";
+"add_restaurant_not_found" = "Restoran topilmadi.";
+"add_restaurant_something_went_wrong" = "Nimadir xato ketdi.";
+"location" = "Joylashuv";
+"location_not_selected" = "Joylashuv tanlanmagan";
+"location_select" = "Tanlash";
+"location_select_location" = "Joylashuvni tanlang";
+"location_selected" = "Tanlangan joylashuv";
+"location_tap_map" = "Joylashuvni tanlash uchun xaritaga bosing.";
+"location_confirm" = "Joylashuvni tasdiqlash";
+"location_finding_address" = "Manzil aniqlanmoqda...";
+"location_access" = "Joylashuvga kirish";
+"location_access_message" = "Joriy joylashuvingizdan foydalanish uchun Sozlamalarda joylashuvga kirishga ruxsat bering.";
+"location_cancel" = "Bekor qilish";
+"location_open_settings" = "Sozlamalarni ochish";
+
+// MARK: - Edit Profile
+
+"profile_edit" = "Profilni tahrirlash";
+"profile_change_photo" = "Rasmni o‘zgartirish";
+"profile_first_name" = "Ism";
+"profile_last_name" = "Familiya";
+"profile_save" = "Saqlash";
+
+"profile_first_name_required" = "Ismni kiriting.";
+"profile_update_success" = "Profil muvaffaqiyatli yangilandi.";
+"profile_update_failed" = "Profilni yangilashda xatolik yuz berdi.";
+"profile_failed_prepare_avatar" = "Rasmni tayyorlashda xatolik yuz berdi.";
+
+"my_restaurant_delete_title" = "Restoranni o‘chirish";
+"my_restaurant_delete_message" = "Restoraningizni o‘chirishni xohlaysizmi?";
+"my_restaurant_delete_success" = "Restoraningiz o‘chirildi.";
+"my_restaurant_delete_error" = "Restoranni o‘chirishda xatolik yuz berdi.";

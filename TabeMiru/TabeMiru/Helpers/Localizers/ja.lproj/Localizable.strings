@@ -1,0 +1,335 @@
+"tab_home" = "ホーム";
+"tab_search" = "検索";
+"tab_add" = "マイレストラン";
+"tab_profile" = "プロフィール";
+
+"nav_home" = "TabeMiru";
+"nav_search" = "検索";
+"nav_add" = "マイレストラン";
+"nav_profile" = "プロフィール";
+
+
+// MARK: - Categories
+
+"category.all" = "すべて";
+
+"category.uzbek" = "ウズベク料理";
+"category.japanese" = "日本料理";
+"category.korean" = "韓国料理";
+"category.chinese" = "中華料理";
+"category.indian" = "インド料理";
+"category.italian" = "イタリア料理";
+"category.french" = "フランス料理";
+"category.american" = "アメリカ料理";
+"category.mexican" = "メキシコ料理";
+"category.turkish" = "トルコ料理";
+"category.thai" = "タイ料理";
+"category.vietnamese" = "ベトナム料理";
+"category.spanish" = "スペイン料理";
+"category.greek" = "ギリシャ料理";
+"category.arabic" = "アラブ料理";
+"category.mediterranean" = "地中海料理";
+
+"category.cafe" = "カフェ";
+"category.fast_food" = "ファストフード";
+"category.bakery" = "ベーカリー";
+"category.pizzeria" = "ピザ";
+"category.steakhouse" = "ステーキ";
+"category.seafood" = "シーフード";
+"category.barbecue" = "バーベキュー";
+"category.dessert" = "デザート";
+"category.vegetarian" = "ベジタリアン";
+"category.vegan" = "ビーガン";
+
+"category.other" = "その他";
+
+
+// MARK: - Home
+
+"home_good_morning" = "おはようございます、";
+"home_good_afternoon" = "こんにちは、";
+"home_good_evening" = "こんばんは、";
+
+"home_categories" = "カテゴリー";
+
+"home_all_restaurants" = "すべてのレストラン（%d）";
+"home_category_restaurants" = "%@レストラン（%d）";
+
+"home_featured_restaurants" = "おすすめのレストラン";
+"home_popular_near_you" = "近くの人気レストラン";
+
+
+// MARK: - All Restaurants
+
+"all_restaurants_title" = "すべてのレストラン";
+
+
+// MARK: - Common
+
+"common_all" = "すべて";
+"common_other" = "その他";
+
+"common_cancel" = "キャンセル";
+"common_ok" = "OK";
+
+"common_error" = "エラー";
+"common_success" = "成功";
+
+"common_save" = "保存";
+"common_select" = "選択";
+
+"common_delete" = "削除";
+"common_edit" = "編集";
+
+"common_back" = "戻る";
+"common_close" = "閉じる";
+
+"common_yes" = "はい";
+"common_no" = "いいえ";
+
+"common_see_all" = "すべて見る";
+
+"common_open" = "営業中";
+"common_closed" = "営業時間外";
+
+"common_not_provided" = "未提供";
+"common_no_description" = "説明はありません";
+
+"common_phone" = "電話";
+"common_website" = "ウェブサイト";
+"common_address" = "住所";
+"common_location" = "場所";
+"common_description" = "説明";
+
+"common_reviews" = "レビュー";
+
+"common_loading" = "読み込み中...";
+"common_something_went_wrong" = "問題が発生しました";
+
+"common_share" = "共有";
+
+"common_no_reviews" = "レビューはありません";
+"common_km_away" = "%@ km";
+"common_opening_hours" = "%@–%@";
+
+
+// MARK: - Restaurant
+
+"restaurant_reviews" = "レビュー";
+"restaurant_write_review" = "レビューを書く";
+"restaurant_add_to_favorites" = "お気に入りに追加";
+
+
+// MARK: - Profile
+
+"my_activity" = "マイアクティビティ";
+"my_reviews" = "マイレビュー";
+"my_restaurants" = "マイレストラン";
+"saved" = "保存済み";
+
+"settings" = "設定";
+"language" = "言語";
+"notifications" = "通知";
+
+"other" = "その他";
+"about" = "このアプリについて";
+"log_out" = "ログアウト";
+
+
+// MARK: - Languages
+
+"english" = "英語";
+"uzbek" = "ウズベク語";
+"russian" = "ロシア語";
+"japanese" = "日本語";
+
+
+// MARK: - Restaurant Detail
+
+"detail_write_review" = "レビューを書く";
+"detail_reviews" = "レビュー";
+"detail_phone" = "電話";
+"detail_website" = "ウェブサイト";
+"detail_location" = "場所";
+"detail_get_directions" = "ルートを検索";
+"detail_opening_hours_unavailable" = "営業時間は利用できません";
+"detail_mon_sun_hours" = "月〜日: %@ - %@";
+"detail_see_all_reviews" = "すべてのレビューを見る";
+
+"detail_share_experience" = "あなたの体験を共有してください";
+"detail_first_review" = "このレストランの最初のレビューを書いて\nコミュニティに貢献しましょう！";
+
+"detail_reviews_count" = "（%d件のレビュー）";
+"detail_reviews_count_k" = "（%@千件のレビュー）";
+
+
+// MARK: - Write Review
+
+"review_write_title" = "レビューを書く";
+"review_tap_to_rate" = "タップして評価";
+"review_your_experience" = "あなたの体験";
+"review_placeholder" = "気に入った料理は？サービスはいかがでしたか？";
+"review_post" = "レビューを投稿";
+
+"review_rating_required" = "評価が必要です";
+"review_rating_required_message" = "レビューを投稿する前に評価を選択してください。";
+
+"review_posted" = "レビューを投稿しました！";
+"review_posted_message" = "体験を共有していただきありがとうございます。";
+
+"review_unable_to_post" = "投稿できませんでした";
+"review_login_required" = "ログインが必要です";
+"review_login_required_message" = "レビューを書くにはログインしてください。";
+
+"review_something_went_wrong" = "問題が発生しました";
+"review_check_connection" = "インターネット接続を確認して、もう一度お試しください。";
+
+
+// MARK: - Edit Review
+
+"review_edit_title" = "レビューを編集";
+"review_save_changes" = "変更を保存";
+"review_delete" = "レビューを削除";
+
+"review_delete_confirmation" = "レビューを削除してもよろしいですか？";
+"review_deleted" = "レビューを削除しました";
+"review_deleted_message" = "レビューが削除されました。";
+
+"review_updated" = "レビューを更新しました";
+"review_updated_message" = "レビューが更新されました。";
+
+
+// MARK: - All Reviews
+
+"all_reviews_title" = "すべてのレビュー";
+"all_reviews_empty" = "まだレビューはありません。";
+"all_reviews_empty_message" = "最初にあなたの体験を共有しましょう！";
+"restaurant_reviews_count" = "（%@件のレビュー）";
+"restaurant_opening_hours_format" = "月〜日: %@ - %@";
+"restaurant_first_review_message" = "このレストランの最初のレビューを書いて\nコミュニティに貢献しましょう！";
+"restaurant_see_all_reviews" = "すべてのレビューを見る";
+
+
+// MARK: - Restaurant Detail / Opening Hours
+
+"detail_opening_hours" = "営業時間";
+"detail_opening_hours_unavailable" = "営業時間は利用できません";
+"detail_mon_sun_hours" = "%@ - %@";
+"common_all" = "すべて";
+"common_open" = "営業中";
+"common_closed" = "営業時間外";
+"common_km_away" = "%@ km";
+
+"home_all_restaurants" = "すべてのレストラン（%d）";
+"home_category_restaurants" = "%@レストラン（%d）";
+
+// MARK: - Search
+
+"search_title" = "検索";
+"search_placeholder" = "レストランを検索";
+"search_no_results" = "レストランが見つかりません";
+"search_no_results_message" = "別の名前またはカテゴリーで検索してみてください。";
+"search_clear" = "クリア";
+"search_categories" = "カテゴリー";
+
+// MARK: - Restaurant Status
+
+"restaurant_open" = "営業中";
+"restaurant_closed" = "営業時間外";
+"my_restaurant" = "マイレストラン";
+"my_restaurant_add_title" = "レストランを登録";
+"my_restaurant_add_description" = "あなたのレストランをTabeMiruコミュニティで紹介し、お客様の体験を共有しましょう。";
+"my_restaurant_add_button" = "レストランを登録";
+"my_restaurant_statistics" = "レストランの統計";
+"my_restaurant_average_rating" = "平均評価";
+"my_restaurant_reviews" = "レビュー";
+"my_restaurant_details" = "レストラン情報";
+"my_restaurant_address" = "住所";
+"my_restaurant_phone" = "電話番号";
+"my_restaurant_website" = "ウェブサイト";
+"my_restaurant_opening_hours" = "営業時間";
+"my_restaurant_description" = "説明";
+"my_restaurant_edit" = "レストランを編集";
+
+// MARK: - Add Restaurant
+
+"add_restaurant_title" = "レストランを追加";
+"add_restaurant_edit_title" = "レストランを編集";
+
+"add_restaurant_cover_image" = "カバー画像";
+"add_restaurant_upload_photo_hint" = "タップして高品質の写真をアップロード";
+
+"add_restaurant_name" = "レストラン名";
+"add_restaurant_name_placeholder" = "レストラン名を入力";
+
+"add_restaurant_category" = "カテゴリー";
+"add_restaurant_category_placeholder" = "例：日本料理、カフェ、イタリア料理";
+
+"add_restaurant_address" = "住所";
+"add_restaurant_address_placeholder" = "レストランの住所";
+
+"add_restaurant_location" = "場所";
+"add_restaurant_location_not_selected" = "場所が選択されていません";
+"add_restaurant_select" = "選択";
+
+"add_restaurant_phone" = "電話番号";
+"add_restaurant_phone_placeholder" = "電話番号";
+
+"add_restaurant_website" = "ウェブサイト";
+"add_restaurant_website_placeholder" = "https://example.com";
+
+"add_restaurant_opening_time" = "開店時間";
+"add_restaurant_opening_time_placeholder" = "例：09:00";
+
+"add_restaurant_closing_time" = "閉店時間";
+"add_restaurant_closing_time_placeholder" = "例：22:00";
+
+"add_restaurant_description" = "説明";
+
+"add_restaurant_save" = "レストランを追加";
+"add_restaurant_save_changes" = "変更を保存";
+
+"add_restaurant_missing_name" = "名前が未入力です";
+"add_restaurant_missing_name_message" = "レストラン名を入力してください。";
+
+"add_restaurant_missing_category" = "カテゴリーが未入力です";
+"add_restaurant_missing_category_message" = "レストランのカテゴリーを入力してください。";
+
+"add_restaurant_missing_address" = "住所が未入力です";
+"add_restaurant_missing_address_message" = "レストランの住所を入力してください。";
+
+"add_restaurant_missing_location" = "場所が選択されていません";
+"add_restaurant_missing_location_message" = "地図からレストランの場所を選択してください。";
+
+"add_restaurant_please_login_again" = "もう一度ログインしてください。";
+"add_restaurant_not_found" = "レストランが見つかりません。";
+"add_restaurant_something_went_wrong" = "問題が発生しました。";
+"location" = "位置情報";
+"location_not_selected" = "位置情報が選択されていません";
+"location_select" = "選択";
+"location_select_location" = "位置情報を選択";
+"location_selected" = "選択した位置情報";
+"location_tap_map" = "地図をタップして位置情報を選択してください。";
+"location_confirm" = "位置情報を確定";
+"location_finding_address" = "住所を取得しています...";
+"location_access" = "位置情報へのアクセス";
+"location_access_message" = "現在地を使用するには、設定で位置情報へのアクセスを許可してください。";
+"location_cancel" = "キャンセル";
+"location_open_settings" = "設定を開く";
+// MARK: - Edit Profile
+
+"profile_edit" = "プロフィールを編集";
+"profile_change_photo" = "写真を変更";
+"profile_first_name" = "名";
+"profile_last_name" = "姓";
+"profile_save" = "保存";
+
+"profile_first_name_required" = "名前を入力してください。";
+"profile_update_success" = "プロフィールを更新しました。";
+"profile_update_failed" = "プロフィールの更新に失敗しました。";
+"profile_failed_prepare_avatar" = "写真の準備に失敗しました。";
+
+"my_restaurant_delete_title" = "レストランを削除";
+"my_restaurant_delete_message" = "このレストランを削除してもよろしいですか？";
+"my_restaurant_delete_success" = "レストランを削除しました。";
+"my_restaurant_delete_error" = "レストランの削除に失敗しました。";
