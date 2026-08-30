@@ -46,14 +46,16 @@ TabeMiru is a full-stack application consisting of:
 
 ## Screenshots
 
-![Home](screenshots/home.png)
+## 📱 Screenshots
 
-![Search](screenshots/search.png)
+<p align="center">
+  <img src="screenshots/home.png" width="220">
+  <img src="screenshots/search.png" width="220">
+  <img src="screenshots/restaurantDetail.png" width="220">
+</p>
 
-![Restaurant Detail](screenshots/restaurantDetail.png)
-
-![Restaurant Detail 2](screenshots/restaurantDetail2.png)
-
-![My Restaurant](screenshots/myRestaurant.png)
-
-![Profile](screenshots/profile.png)
+<p align="center">
+  <img src="screenshots/restaurantDetail2.png" width="220">
+  <img src="screenshots/myRestaurant.png" width="220">
+  <img src="screenshots/profile.png" width="220">
+</p>
