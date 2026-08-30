@@ -44,3 +44,16 @@ TabeMiru is a full-stack application consisting of:
 - 👤 User profile
 - 🌐 English, Russian, Uzbek and Japanese localization
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="180">
+  <img src="screenshots/search.png" width="180">
+  <img src="screenshots/restaurantDetail.png" width="180">
+</p>
+
+<p align="center">
+  <img src="screenshots/restaurantDetail2.png" width="180">
+  <img src="screenshots/myRestaurant.png" width="180">
+  <img src="screenshots/profile.png" width="180">
+</p>
